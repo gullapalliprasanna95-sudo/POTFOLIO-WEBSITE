@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prasanna Gullapalli | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b1020;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00e5ff;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(11,16,32,.8),rgba(11,16,32,.9)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+    background-size:cover;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero h2{
+    color:#00e5ff;
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration:none;
+    background:#00e5ff;
+    color:#000;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+    color:#00e5ff;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:20px;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00e5ff55;
+}
+
+.about p{
+    line-height:1.8;
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.skills .card{
+    text-align:center;
+    font-weight:600;
+}
+
+.timeline{
+    border-left:3px solid #00e5ff;
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+.timeline-item h3{
+    color:#00e5ff;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:block;
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#050914;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Prasanna</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <h1>Prasanna Gullapalli</h1>
+
+    <h2 id="typing"></h2>
+
+    <p>
+        Passionate about Machine Learning, Artificial Intelligence,
+        Cloud Computing and Data Science. Dedicated to building
+        intelligent solutions and continuously exploring innovative
+        technologies that create real-world impact.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Work</a>
+
+</section>
+
+<section id="about" class="about">
+
+    <h2 class="title">About Me</h2>
+
+    <p>
+        I am an aspiring Machine Learning and Cloud Engineer currently
+        pursuing a Bachelor of Engineering at Sri Chandrasekharendra
+        Saraswathi Viswa Mahavidyalaya while simultaneously studying
+        Data Science and Applications at IIT Madras.
+
+        I enjoy solving real-world problems through machine learning,
+        cloud technologies and data-driven decision making.
+        My goal is to contribute to innovative AI systems and scalable
+        cloud architectures that improve people's lives.
+    </p>
+
+</section>
+
+<section id="education">
+
+    <h2 class="title">Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Bachelor of Engineering</h3>
+            <p>
+                Sri Chandrasekharendra Saraswathi
+                Viswa Mahavidyalaya
+            </p>
+            <p>CGPA: 9.11 / 10</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>BS in Data Science & Applications</h3>
+            <p>Indian Institute of Technology Madras</p>
+            <p>Currently Pursuing</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills" class="skills">
+
+    <h2 class="title">Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">Python</div>
+        <div class="card">Machine Learning</div>
+        <div class="card">AWS EC2</div>
+        <div class="card">AWS S3</div>
+        <div class="card">AWS IAM</div>
+        <div class="card">Statistics</div>
+        <div class="card">Probability</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Git & GitHub</div>
+        <div class="card">Problem Solving</div>
+
+    </div>
+
+</section>
+
+<section id="certifications">
+
+    <h2 class="title">Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            Google AI Essentials
+        </div>
+
+        <div class="card">
+            Google Prompting Essentials
+        </div>
+
+        <div class="card">
+            Cisco Python Essentials
+        </div>
+
+        <div class="card">
+            AWS Cloud Learning
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="title">Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Student Performance Prediction</h3>
+
+            <br>
+
+            <p>
+                Developed an end-to-end Machine Learning model
+                to predict academic outcomes using regression
+                and classification techniques.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Portfolio Website</h3>
+
+            <br>
+
+            <p>
+                Designed and developed a fully responsive
+                personal portfolio website using HTML,
+                CSS and JavaScript.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>AWS Cloud Architecture Case Study</h3>
+
+            <br>
+
+            <p>
+                Designed scalable cloud infrastructure
+                using Amazon EC2, IAM and cloud security
+                best practices.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="title">Achievements</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            CGPA 9.11 / 10
+        </div>
+
+        <div class="card">
+            IIT Madras Data Science Program
+        </div>
+
+        <div class="card">
+            Multiple AI & Cloud Projects
+        </div>
+
+        <div class="card">
+            Continuous Technology Learner
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <a href="mailto:gullapalliprasanna95@gmail.com">
+        gullapalliprasanna95@gmail.com
+    </a>
+
+    <a href="tel:7989832445">
+        7989832445
+    </a>
+
+    <a href="https://linkedin.com/in/prasanna-gullapalli-4a3225350" target="_blank">
+        LinkedIn Profile
+    </a>
+
+    <a href="https://github.com/gullapalliprasanna95-sudo" target="_blank">
+        GitHub Profile
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Prasanna Gullapalli | AI • ML • Cloud</p>
+</footer>
+
+<script>
+
+const text = [
+"Machine Learning Enthusiast",
+"AI & Cloud Enthusiast",
+"Aspiring Data Scientist",
+"Future AI Engineer"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+
+if(count === text.length){
+count = 0;
+}
+
+currentText = text[count];
+letter = currentText.slice(0, ++index);
+
+document.getElementById("typing").textContent = letter;
+
+if(letter.length === currentText.length){
+
+count++;
+index = 0;
+
+setTimeout(type,1000);
+
+}else{
+
+setTimeout(type,100);
+}
+
+})();
+
+</script>
+
+</body>
+</html>
